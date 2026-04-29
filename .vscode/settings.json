@@ -1,0 +1,24 @@
+{
+  "workbench.colorCustomizations": {
+    "titleBar.activeBackground": "#1b05e4",
+    "titleBar.activeForeground": "#ffffff",
+    "titleBar.inactiveBackground": "#140c5c",
+    "titleBar.inactiveForeground": "#ffffff",
+  },
+  "mypy-type-checker.cwd": "${workspaceFolder}/src",
+  "mypy-type-checker.importStrategy": "fromEnvironment",
+  "mypy-type-checker.interpreter": [
+    "${workspaceFolder}/.venv/Scripts/python.exe"
+  ],
+  "mypy-type-checker.path": [
+    "${workspaceFolder}/.venv/Scripts/mypy.exe"
+  ],
+  "flake8.importStrategy": "fromEnvironment",
+  "flake8.cwd": "${workspaceFolder}/src",
+  "flake8.interpreter": [
+    "${workspaceFolder}/.venv/Scripts/python.exe"
+  ],
+  "flake8.path": [
+    "${workspaceFolder}/.venv/Scripts/flake8.exe"
+  ]
+}

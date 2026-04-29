@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-proofreader"
+version = "0.1.0"
+description = "llm-proofreader is a Python module that performs proofreading using LLM (Language-Lettered Proofreading)."
+readme = "README.md"
+requires-python = ">=3.14.4"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "flake8-docstrings>=1.7.0",
+  "mypy>=1.20.1",
+  "types-pyyaml==6.0.12.20260408",
+]
+release = ["pyinstaller>=6.19.0", "pip-licenses>=5.5.5", "pipdeptree>=2.35.1"]
+
+[project.scripts]
+llm_proofreader = "llm_proofreader.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.mypy]
+python_version = "3.14"
+strict = true
+
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+no_implicit_optional = true
+ignore_missing_imports = true
